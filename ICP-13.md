@@ -12,8 +12,10 @@ I began by importing the appropriate libraries and modules. I then made some mod
 
 Autoencoder Code.
 
-![image](https://user-images.githubusercontent.com/72952948/116770483-f3676800-aa09-11eb-8cfa-60ae0de1395d.png)
-![image](https://user-images.githubusercontent.com/72952948/116770498-1265fa00-aa0a-11eb-9856-4b51367504a7.png)
+![image](https://user-images.githubusercontent.com/72952948/116770696-252cfe80-aa0b-11eb-8c4e-758af48b54d4.png)
+![image](https://user-images.githubusercontent.com/72952948/116770714-40980980-aa0b-11eb-8779-60953bd65bb5.png)
+![image](https://user-images.githubusercontent.com/72952948/116770723-573e6080-aa0b-11eb-8151-0747d450b0a6.png)
+
 
 Autoencoder Output, Image Prediction, Accuracy and Loss Models.
 
@@ -29,8 +31,8 @@ I repeated most of what I did for Autoencoder.py such as adding to the source co
 
 DenoiseningAutoencoder Code.
 
-![image](https://user-images.githubusercontent.com/72952948/115948211-687af080-a492-11eb-9fe0-938fd0491441.png)
-![image](https://user-images.githubusercontent.com/72952948/115948276-e212de80-a492-11eb-97bb-2dcaec6b5188.png)
+![image](https://user-images.githubusercontent.com/72952948/116770483-f3676800-aa09-11eb-8cfa-60ae0de1395d.png)
+![image](https://user-images.githubusercontent.com/72952948/116770498-1265fa00-aa0a-11eb-9856-4b51367504a7.png)
 ![image](https://user-images.githubusercontent.com/72952948/116770552-725ca080-aa0a-11eb-9e64-31d54b8db718.png)
 
 
