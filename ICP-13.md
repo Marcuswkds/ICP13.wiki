@@ -44,8 +44,8 @@ DenoiseningAutoencoder Output, Image Prediction, Accuracy and Loss Models.\
 ![image](https://user-images.githubusercontent.com/72952948/116770591-c7001b80-aa0a-11eb-8640-82e200e2be57.png)
 
 
-Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=27f8d909-9449-49a7-af3d-ad14004aa212
+Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8cedc8d7-94b7-4248-9819-ad1b0049c789
 
 # Conclusion
 
-This week I was able to learn more about the how to use saved models for accurate text prediction, applying the GridSearchCV on source code and was also able to lean about the differences between FNN and RNN.
+This week I was able to learn more about how to add more hidden layers to autoencoder, predictions on test data and visualization of the reconstructed version of that test data using Matplotlib on both the autoencoder and denoisening autoencoder, plotting the loss and accuracy using the history object and visualizing the compressed version of the input data in the middle layer.
