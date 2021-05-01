@@ -1,50 +1,45 @@
-In Class Programming on Text Prediction using saved models.
+In Class Programming on Autoencoder.
 
 Marcus Wong Ken Ji
 
-4/23/2021
+4/30/2021
 
-Description of ICP: Learning how to save and utilize saved model to predict new text data, apply GridSearchCV on source codes, and applying code on spam dataset to observe accuracies.
+Description of ICP: Learning how to add more hidden layers to autoencoder, predictions on test data and visualization of the reconstructed version of that test data using Matplotlib on both the autoencoder and denoisening autoencoder, plotting the loss and accuracy using the history object and visualizing the compressed version of the input data in the middle layer.
 
-# Question 1.
+# Autoencoder.py.
 
-I began by importing the appropriate libraries and modules. In order to compare the performance, I added some code to make the given source code run such as creating the model needed for the text prediction. Using the saved model, the emotion for the input text is predicted, using guidelines such as positive, negative and neutral. After running the code, I was able to obtain an accuracy score of 0.6764962673187256 and a loss of 0.7506994009017944. The prediction for the input text “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump” was also accurate as it conveyed a positive emotion.
-Question 1 Code.
+I began by importing the appropriate libraries and modules. I then made some modifications and added to the source code that was given, such as adding one more hidden layer. Next, I changed the optimizer from the Adadelta optimizer to the Adam optimizer in order to get more accurate images. Then, I added code in order to predict the images, and also plotted the Accuracy and Loss models using Matplotlib. I also trained the model using 50 epochs. After running the code, I was able to obtain an accuracy of 0.0302 and a loss of 0.2744. The image produced is very accurate to the source.
 
-![image](https://user-images.githubusercontent.com/72952948/115948033-4f257480-a491-11eb-8cdf-0b0980fdaf73.png)
-![image](https://user-images.githubusercontent.com/72952948/115948061-6b291600-a491-11eb-87b7-60372c7ada08.png)
-![image](https://user-images.githubusercontent.com/72952948/115948075-809e4000-a491-11eb-82fb-3d49aaa283f3.png)
+Autoencoder Code.
+
+![image](https://user-images.githubusercontent.com/72952948/116770483-f3676800-aa09-11eb-8cfa-60ae0de1395d.png)
+![image](https://user-images.githubusercontent.com/72952948/116770498-1265fa00-aa0a-11eb-9856-4b51367504a7.png)
+
+Autoencoder Output, Image Prediction, Accuracy and Loss Models.
+
+![image](https://user-images.githubusercontent.com/72952948/116770365-e7c77180-aa08-11eb-86ce-82f68733a62c.png)
+![image](https://user-images.githubusercontent.com/72952948/116770353-d1211a80-aa08-11eb-8d09-0b9c05d5767d.png)
+![image](https://user-images.githubusercontent.com/72952948/116770370-f877e780-aa08-11eb-813e-67a7267c00f1.png)
+![image](https://user-images.githubusercontent.com/72952948/116770374-03327c80-aa09-11eb-8eba-a8dc53b0774b.png)
 
 
-Question 1 Output.
+# DenoiseningAutoencoder.py.
 
-![image](https://user-images.githubusercontent.com/72952948/115948089-9449a680-a491-11eb-9d65-ecfeda1ec35f.png)
+I repeated most of what I did for Autoencoder.py such as adding to the source code to make it run. I also added another hidden layer, changing the optimizer from Adadelta to Adam for more accurate images, and also trained the model for 50 epochs. After running the program, I was able to obtain an accuracy of 0.0206 and a loss of 0.2893. After removing the noise, the image produced was very accurate to the source image.
 
-
-# Question 2.
-
-For Question 2, I repeated most of what I did in question 1 such as adding to the source code to make it run. However, I also applied the GridSearchCV on the source code in order to observe the changes. After running the code, I was able to obtain an accuracy score of 0.6475 and a loss of 0.8221. The best was using a batch size of 32 with 2 epochs, yielding an accuracy of 0.680834 after using the GridSearchCV.
-Question 2 Code.
+DenoiseningAutoencoder Code.
 
 ![image](https://user-images.githubusercontent.com/72952948/115948211-687af080-a492-11eb-9fe0-938fd0491441.png)
 ![image](https://user-images.githubusercontent.com/72952948/115948276-e212de80-a492-11eb-97bb-2dcaec6b5188.png)
+![image](https://user-images.githubusercontent.com/72952948/116770552-725ca080-aa0a-11eb-9e64-31d54b8db718.png)
 
-Question 2 Output.
 
-![image](https://user-images.githubusercontent.com/72952948/115948321-3ddd6780-a493-11eb-8f2a-ad9a8bfeab9d.png)
+DenoiseningAutoencoder Output, Image Prediction, Accuracy and Loss Models.\
 
-# Question 3.
-
-For Question 3, I repeated the steps in questions 1 and 2, but applied the source code on a different dataset, which was the spam.csv file. After running the code I was able to obtain an accuracy score of 79.01%. There were 4 out of 4 correct predictions.
-
-Question 3 Code.
-
-![image](https://user-images.githubusercontent.com/72952948/115948341-79783180-a493-11eb-8afe-54b14b4ec47c.png)
-![image](https://user-images.githubusercontent.com/72952948/115948355-8c8b0180-a493-11eb-8846-1ebeff73b513.png)
-
-Question 3 Output.
-
-![image](https://user-images.githubusercontent.com/72952948/115948375-a298c200-a493-11eb-9694-91a3a268e451.png)
+![image](https://user-images.githubusercontent.com/72952948/116770627-db441880-aa0a-11eb-8e94-546ed9528d52.png)
+![image](https://user-images.githubusercontent.com/72952948/116770579-a59f2f80-aa0a-11eb-8809-9f770ed815a4.png)
+![image](https://user-images.githubusercontent.com/72952948/116770587-bea7e080-aa0a-11eb-93f1-e8edfd92b147.png)
+![image](https://user-images.githubusercontent.com/72952948/116770591-c7001b80-aa0a-11eb-8640-82e200e2be57.png)
 
 
 Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=27f8d909-9449-49a7-af3d-ad14004aa212
